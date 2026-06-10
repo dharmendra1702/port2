@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Dharmendra Reddy M S — Systems Engineer & Full-Stack Developer</title>
+<meta name="description" content="Portfolio of Dharmendra Reddy M S — Systems Engineer at TCS, Full-Stack Developer and AI/ML enthusiast."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<nav class="nav" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">DR<span class="dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="certifications.html">Certifications</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="skills.html">Skills</a>
+    <a href="experience.html">Experience</a><a href="projects.html">Projects</a>
+    <a href="certifications.html">Certifications</a><a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<!-- ═══════════════════ HERO ═══════════════════ -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-text">
+      <p class="hero-eyebrow">Based in Hyderabad, India</p>
+      <h1 class="hero-title">
+        Dharmendra<br/>
+        <em>Reddy M S</em>
+      </h1>
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:28px;font-size:1rem;color:var(--ink-3)">
+        <span style="font-family:var(--fm);font-size:.8rem;color:var(--accent)">›</span>
+        <span id="typed-role" style="font-family:var(--fm);font-weight:500;color:var(--ink-2)"></span>
+        <span style="display:inline-block;width:2px;height:18px;background:var(--accent);animation:blink .8s step-end infinite;margin-left:1px"></span>
+      </div>
+      <style>@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}</style>
+      <p class="hero-desc">CS &amp; AI graduate crafting scalable software, intelligent systems, and meaningful digital experiences. Currently a <strong>Systems Engineer at Tata Consultancy Services</strong>, Hyderabad.</p>
+      <div class="hero-cta">
+        <a href="projects.html" class="btn btn-primary btn-lg">View My Work</a>
+        <a href="contact.html" class="btn btn-outline btn-lg">Get in Touch</a>
+      </div>
+      <div class="hero-socials">
+        <a href="mailto:dharmu17reddy@gmail.com" title="Email">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+        </a>
+        <a href="https://linkedin.com" target="_blank" title="LinkedIn">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://github.com" target="_blank" title="GitHub">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-photo-col">
+      <div class="photo-bg-blob"></div>
+      <img src="photo.jpg" alt="Dharmendra Reddy" class="hero-photo"/>
+      <div class="photo-card-float top-left">
+        <div class="fcf-label">Current Role</div>
+        <div class="fcf-value">Systems Eng <span>@ TCS</span></div>
+      </div>
+      <div class="photo-card-float bot-right">
+        <div class="fcf-label">Location</div>
+        <div class="fcf-value">Hyderabad <span>🇮🇳</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-stats stagger">
+    <div class="stat-item">
+      <div class="stat-num"><span data-target="5" data-suffix="+">0+</span></div>
+      <div class="stat-label">Projects Built</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num"><span data-target="3">0</span></div>
+      <div class="stat-label">Internships</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num"><span data-target="7" data-suffix="+">0+</span></div>
+      <div class="stat-label">Languages</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num"><span data-target="50" data-suffix="+">0+</span></div>
+      <div class="stat-label">Students Trained</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ ABOUT SNAPSHOT ═══════════════════ -->
+<section class="about-snap">
+  <div class="container">
+    <div class="about-snap-grid">
+      <div class="snap-media reveal-left">
+        <div class="snap-img-wrap">
+          <img src="photo.jpg" alt="Dharmendra Reddy"/>
+        </div>
+        <div class="snap-tag-float">
+          <div class="snap-tag">
+            <div class="snap-tag-icon">🎓</div>
+            <div class="snap-tag-info">
+              <span class="snap-tag-val">B.E. CS & AI</span>
+              <span class="snap-tag-sub">CGPA 7.66</span>
+            </div>
+          </div>
+          <div class="snap-tag">
+            <div class="snap-tag-icon">🏢</div>
+            <div class="snap-tag-info">
+              <span class="snap-tag-val">TCS Engineer</span>
+              <span class="snap-tag-sub">Apr 2026 – Present</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="snap-content reveal-right">
+        <p class="section-label">Who I am</p>
+        <h2 class="section-heading">Crafting intelligent software, one line at a <em>time</em></h2>
+        <p class="snap-intro">I'm a Computer Science and Artificial Intelligence graduate who loves building things that work beautifully — from full-stack web platforms to real-time AI systems running on edge devices.</p>
+        <div class="snap-bullets">
+          <div class="snap-bullet">
+            <div class="sb-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <span>Full-stack developer with Java, Django, PHP, and modern JS — building end-to-end products.</span>
+          </div>
+          <div class="snap-bullet">
+            <div class="sb-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2a10 10 0 1 0 0 20A10 10 0 0 0 12 2z"/><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32"/></svg>
+            </div>
+            <span>AI/ML practitioner — YOLO object detection, OpenAI API integrations, IoT systems on Raspberry Pi.</span>
+          </div>
+          <div class="snap-bullet">
+            <div class="sb-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+            </div>
+            <span>Systems Engineer at TCS — trained in enterprise technologies, agile delivery, and production systems.</span>
+          </div>
+          <div class="snap-bullet">
+            <div class="sb-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <span>Community builder — organized workshops training 50+ students, coordinated 30-student internship batches.</span>
+          </div>
+        </div>
+        <div class="ap-cta-row">
+          <a href="about.html" class="btn btn-primary">Read Full Story</a>
+          <a href="projects.html" class="btn btn-outline">See My Work</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ FEATURED PROJECTS ═══════════════════ -->
+<section class="feat-projects">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">Selected work</p>
+      <h2 class="section-heading">Featured <em>Projects</em></h2>
+      <p class="section-sub">A selection of my best work spanning full-stack development, AI/ML systems, and IoT applications.</p>
+    </div>
+    <div class="feat-proj-grid stagger">
+      <div class="fp-card">
+        <div class="fp-card-head"><span>🛒</span></div>
+        <div class="fp-card-body">
+          <div class="fp-card-tag">Full-Stack · Django</div>
+          <div class="fp-card-name">CraveCart</div>
+          <p class="fp-card-desc">Full-stack food ordering platform with restaurant browsing, cart, Razorpay payments, coupon discounts, and live order tracking with email notifications.</p>
+          <div class="fp-card-chips"><span class="fp-chip">Django</span><span class="fp-chip">PostgreSQL</span><span class="fp-chip">Razorpay</span><span class="fp-chip">Python</span></div>
+          <div class="fp-card-links">
+            <a href="#" class="fp-link">Live Demo</a>
+            <a href="#" class="fp-link ghost">GitHub</a>
+          </div>
+        </div>
+      </div>
+      <div class="fp-card">
+        <div class="fp-card-head"><span>👁️</span></div>
+        <div class="fp-card-body">
+          <div class="fp-card-tag">AI/ML · IoT</div>
+          <div class="fp-card-name">Object Detection System</div>
+          <p class="fp-card-desc">Assistive YOLOv3 real-time object detection system on Raspberry Pi with voice feedback, ultrasonic sensors, and Blynk IoT monitoring dashboard.</p>
+          <div class="fp-card-chips"><span class="fp-chip">Python</span><span class="fp-chip">YOLOv3</span><span class="fp-chip">RPi</span><span class="fp-chip">Blynk</span></div>
+          <div class="fp-card-links">
+            <a href="#" class="fp-link ghost">GitHub</a>
+          </div>
+        </div>
+      </div>
+      <div class="fp-card">
+        <div class="fp-card-head"><span>🤖</span></div>
+        <div class="fp-card-body">
+          <div class="fp-card-tag">Generative AI · Streamlit</div>
+          <div class="fp-card-name">AI Recipe Generator</div>
+          <p class="fp-card-desc">AI-powered web app generating personalized recipes from user inputs using OpenAI API, with an interactive Streamlit interface for dynamic recommendations.</p>
+          <div class="fp-card-chips"><span class="fp-chip">OpenAI API</span><span class="fp-chip">Streamlit</span><span class="fp-chip">Python</span></div>
+          <div class="fp-card-links">
+            <a href="#" class="fp-link ghost">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:40px" class="reveal">
+      <a href="projects.html" class="btn btn-outline btn-lg">View All Projects →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ SKILLS PREVIEW ═══════════════════ -->
+<section class="skills-preview">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">Technical Stack</p>
+      <h2 class="section-heading">Skills &amp; <em>Expertise</em></h2>
+    </div>
+    <div class="sp-grid">
+      <div class="sp-left reveal-left">
+        <div class="sp-bar-list">
+          <div class="sp-bar"><div class="sp-bar-top"><span class="sp-bar-name">Java</span><span class="sp-bar-pct">88%</span></div><div class="sp-bar-track"><div class="sp-bar-fill" data-w="88"></div></div></div>
+          <div class="sp-bar"><div class="sp-bar-top"><span class="sp-bar-name">Python</span><span class="sp-bar-pct">85%</span></div><div class="sp-bar-track"><div class="sp-bar-fill" data-w="85"></div></div></div>
+          <div class="sp-bar"><div class="sp-bar-top"><span class="sp-bar-name">SQL</span><span class="sp-bar-pct">83%</span></div><div class="sp-bar-track"><div class="sp-bar-fill" data-w="83"></div></div></div>
+          <div class="sp-bar"><div class="sp-bar-top"><span class="sp-bar-name">JavaScript</span><span class="sp-bar-pct">76%</span></div><div class="sp-bar-track"><div class="sp-bar-fill" data-w="76"></div></div></div>
+          <div class="sp-bar"><div class="sp-bar-top"><span class="sp-bar-name">HTML / CSS</span><span class="sp-bar-pct">85%</span></div><div class="sp-bar-track"><div class="sp-bar-fill" data-w="85"></div></div></div>
+          <div class="sp-bar"><div class="sp-bar-top"><span class="sp-bar-name">PHP</span><span class="sp-bar-pct">70%</span></div><div class="sp-bar-track"><div class="sp-bar-fill" data-w="70"></div></div></div>
+        </div>
+      </div>
+      <div class="sp-right reveal-right">
+        <div class="sp-tag-cloud">
+          <div class="sp-tag"><span class="sp-tag-icon">🐍</span>Django</div>
+          <div class="sp-tag"><span class="sp-tag-icon">🐘</span>PostgreSQL</div>
+          <div class="sp-tag"><span class="sp-tag-icon">🐬</span>MySQL</div>
+          <div class="sp-tag"><span class="sp-tag-icon">👁️</span>YOLO</div>
+          <div class="sp-tag"><span class="sp-tag-icon">🤖</span>OpenAI API</div>
+          <div class="sp-tag"><span class="sp-tag-icon">🧠</span>TensorFlow</div>
+          <div class="sp-tag"><span class="sp-tag-icon">🌐</span>REST APIs</div>
+          <div class="sp-tag"><span class="sp-tag-icon">📊</span>Streamlit</div>
+          <div class="sp-tag"><span class="sp-tag-icon">🔧</span>Git/GitHub</div>
+          <div class="sp-tag"><span class="sp-tag-icon">🔌</span>IoT/Blynk</div>
+          <div class="sp-tag"><span class="sp-tag-icon">🐧</span>Linux/Unix</div>
+          <div class="sp-tag"><span class="sp-tag-icon">⚡</span>Agile/Scrum</div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:48px" class="reveal">
+      <a href="skills.html" class="btn btn-outline">View Full Skills →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ EXPERIENCE PREVIEW ═══════════════════ -->
+<section class="exp-preview">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">Career</p>
+      <h2 class="section-heading">Work <em>Experience</em></h2>
+      <p class="section-sub">From AI internships to enterprise engineering — a journey of continuous growth.</p>
+    </div>
+    <div class="ep-grid stagger">
+      <div class="ep-card current">
+        <div class="ep-current-badge"><span class="live-dot" style="display:block;width:6px;height:6px;border-radius:50%;background:white;animation:pulse 1.5s ease-in-out infinite"></span>Current</div>
+        <div class="ep-role">Systems Engineer</div>
+        <div class="ep-company">Tata Consultancy Services</div>
+        <div class="ep-period">Apr 2026 – Present · Hyderabad</div>
+        <p class="ep-desc">Enterprise tech training, Python, Cloud & Full-Stack development. Available for project allocation.</p>
+        <div class="ep-tags"><span>Python</span><span>Cloud</span><span>Enterprise</span><span>Agile</span></div>
+      </div>
+      <div class="ep-card">
+        <div class="ep-role">Full Stack Developer Intern</div>
+        <div class="ep-company">Kodnest Technologies</div>
+        <div class="ep-period">Jun 2025 – Mar 2026 · Bengaluru</div>
+        <p class="ep-desc">Built full-stack web apps with Java, MySQL, HTML/CSS/JS. CRUD operations, DB integrations, Agile sprints.</p>
+        <div class="ep-tags"><span>Java</span><span>MySQL</span><span>JavaScript</span><span>Agile</span></div>
+      </div>
+      <div class="ep-card">
+        <div class="ep-role">AI ML Engineer Intern</div>
+        <div class="ep-company">Rooman Technologies Pvt Ltd</div>
+        <div class="ep-period">Sep 2024 – Feb 2025 · Bengaluru</div>
+        <p class="ep-desc">ML model development in Python. Delivered AI recipe generator using OpenAI API and Streamlit.</p>
+        <div class="ep-tags"><span>Python</span><span>OpenAI</span><span>Streamlit</span><span>ML</span></div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:40px" class="reveal">
+      <a href="experience.html" class="btn btn-outline">Full Timeline →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ CTA BAND ═══════════════════ -->
+<section class="cta-band">
+  <div class="container">
+    <div class="cta-band-inner reveal">
+      <h2>Let's build something <em>great together</em></h2>
+      <p>Open to full-time roles, freelance projects, and interesting collaborations. If you have an idea or opportunity, I'd love to hear about it.</p>
+      <div class="cta-btns" style="margin-bottom:28px">
+        <a href="contact.html" class="btn btn-white btn-lg">Get in Touch</a>
+        <a href="projects.html" class="btn btn-outline-white btn-lg">See My Work</a>
+      </div>
+      <div class="hero-socials" style="justify-content:center">
+        <a href="mailto:dharmu17reddy@gmail.com"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg></a>
+        <a href="#"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+        <a href="#"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="ft-brand">
+        <div class="nav-logo">DR<span class="dot">.</span></div>
+        <p>CS & AI engineer building scalable software and intelligent systems. Currently at TCS, Hyderabad.</p>
+      </div>
+      <div class="ft-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="certifications.html">Certifications</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:dharmu17reddy@gmail.com">dharmu17reddy@gmail.com</a></li>
+          <li><a href="tel:+919611241651">+91 96112 41651</a></li>
+          <li><a href="#">LinkedIn Profile</a></li>
+          <li><a href="#">GitHub Profile</a></li>
+          <li><a href="#">Hyderabad, Telangana</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Dharmendra Reddy M S. Built with passion.</p>
+      <div class="fs">
+        <a href="mailto:dharmu17reddy@gmail.com"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg></a>
+        <a href="#"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+        <a href="#"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

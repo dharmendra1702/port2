@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Projects — Dharmendra Reddy M S</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<nav class="nav" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">DR<span class="dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li><li><a href="experience.html">Experience</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li><li><a href="certifications.html">Certifications</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="skills.html">Skills</a>
+    <a href="experience.html">Experience</a><a href="projects.html">Projects</a>
+    <a href="certifications.html">Certifications</a><a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="container page-hero-inner">
+    <p class="section-label">What I've built</p>
+    <h1 class="section-heading" style="font-size:clamp(2.8rem,6vw,4.2rem)">My <em>Projects</em></h1>
+    <p class="section-sub">A collection of projects spanning full-stack web development, AI/ML systems, IoT applications, and desktop software — each solving a real problem.</p>
+  </div>
+</div>
+
+<section class="projects-page">
+  <div class="container">
+
+    <div class="proj-filter reveal">
+      <button class="pf-btn active" data-filter="all">All Projects</button>
+      <button class="pf-btn" data-filter="fullstack">Full-Stack</button>
+      <button class="pf-btn" data-filter="ai">AI / ML</button>
+      <button class="pf-btn" data-filter="iot">IoT</button>
+      <button class="pf-btn" data-filter="desktop">Desktop</button>
+    </div>
+
+    <div class="proj-grid">
+
+      <!-- CraveCart - Featured -->
+      <div class="proj-card featured-proj" data-cat="fullstack">
+        <div class="proj-card-visual" style="background:linear-gradient(135deg,#dce9f7,#c5ddf5)"><span>🛒</span></div>
+        <div class="proj-card-body">
+          <div class="proj-feat-badge">⭐ Featured Project</div>
+          <div class="proj-name">CraveCart</div>
+          <div class="proj-line">Food Ordering & Delivery Web Platform</div>
+          <p class="proj-desc">A complete food ordering platform built with Django and PostgreSQL. Features restaurant browsing, shopping cart management, a full checkout flow with Razorpay payment gateway integration, coupon and discount system, real-time order status tracking, and automated transactional email notifications for all order events. Built as a production-ready application with authentication, admin dashboard, and responsive UI.</p>
+          <div class="proj-metrics">
+            <div class="proj-metric"><div class="pm-num">5+</div><div class="pm-label">Core Modules</div></div>
+            <div class="proj-metric"><div class="pm-num">100%</div><div class="pm-label">Responsive</div></div>
+            <div class="proj-metric"><div class="pm-num">3</div><div class="pm-label">Integrations</div></div>
+          </div>
+          <div class="proj-stack">
+            <span class="ps-chip">Django</span><span class="ps-chip">PostgreSQL</span><span class="ps-chip">Python</span>
+            <span class="ps-chip">Razorpay API</span><span class="ps-chip">HTML/CSS</span><span class="ps-chip">JavaScript</span>
+          </div>
+          <div class="proj-links">
+            <a href="#" class="pl-btn">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Live Demo
+            </a>
+            <a href="#" class="pl-btn outline">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ATM Simulator -->
+      <div class="proj-card" data-cat="desktop">
+        <div class="proj-card-visual" style="background:linear-gradient(135deg,#e8f5e9,#c8e6c9)"><span>🏦</span></div>
+        <div class="proj-card-body">
+          <div class="proj-name">ATM Simulator & Bank Management</div>
+          <div class="proj-line">Desktop Banking Application · Java Swing</div>
+          <p class="proj-desc">A fully functional ATM simulator and bank management system built with Java Swing for the desktop UI and JDBC with MySQL backend. Features include balance inquiry, deposits and withdrawals, PIN management, fast cash shortcuts, mini-statement generation, and fund transfers. Improved transaction efficiency by 25% through optimized database queries and streamlined UI workflows.</p>
+          <div class="proj-metrics">
+            <div class="proj-metric"><div class="pm-num">25%</div><div class="pm-label">Efficiency Gain</div></div>
+            <div class="proj-metric"><div class="pm-num">8+</div><div class="pm-label">Features</div></div>
+          </div>
+          <div class="proj-stack">
+            <span class="ps-chip">Java</span><span class="ps-chip">Java Swing</span><span class="ps-chip">JDBC</span><span class="ps-chip">MySQL</span>
+          </div>
+          <div class="proj-links">
+            <a href="#" class="pl-btn outline">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Object Detection -->
+      <div class="proj-card" data-cat="ai iot">
+        <div class="proj-card-visual" style="background:linear-gradient(135deg,#fce4ec,#f8bbd0)"><span>👁️</span></div>
+        <div class="proj-card-body">
+          <div class="proj-name">Real-time Object Detection System</div>
+          <div class="proj-line">AI Assistive Tech · Computer Vision · IoT</div>
+          <p class="proj-desc">An assistive technology system for visually impaired users using YOLOv3 for real-time object detection running on a Raspberry Pi. Provides audio feedback via text-to-speech when objects are detected in the camera frame. Integrated ultrasonic sensors for proximity/obstacle detection and a Blynk IoT dashboard for remote monitoring and configuration. Achieves real-time inference at usable frame rates on edge hardware.</p>
+          <div class="proj-metrics">
+            <div class="proj-metric"><div class="pm-num">YOLOv3</div><div class="pm-label">Model</div></div>
+            <div class="proj-metric"><div class="pm-num">Edge</div><div class="pm-label">Deployment</div></div>
+          </div>
+          <div class="proj-stack">
+            <span class="ps-chip">Python</span><span class="ps-chip">YOLOv3</span><span class="ps-chip">OpenCV</span>
+            <span class="ps-chip">Raspberry Pi</span><span class="ps-chip">Blynk IoT</span>
+          </div>
+          <div class="proj-links">
+            <a href="#" class="pl-btn outline">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- AI Recipe Generator -->
+      <div class="proj-card" data-cat="ai">
+        <div class="proj-card-visual" style="background:linear-gradient(135deg,#fff3e0,#ffe0b2)"><span>🤖</span></div>
+        <div class="proj-card-body">
+          <div class="proj-name">AI-Based Food Recipe Generator</div>
+          <div class="proj-line">Generative AI Web App · OpenAI API</div>
+          <p class="proj-desc">A Streamlit-powered web application that uses the OpenAI GPT API to generate personalized recipes based on user-specified ingredients, dietary preferences, cuisine type, and cooking time. Features an intuitive conversational interface, ingredient autocomplete, recipe favoriting, and the ability to adjust serving sizes. Demonstrates practical prompt engineering for consistent, well-structured AI outputs.</p>
+          <div class="proj-metrics">
+            <div class="proj-metric"><div class="pm-num">GPT</div><div class="pm-label">Powered</div></div>
+            <div class="proj-metric"><div class="pm-num">5+</div><div class="pm-label">Filters</div></div>
+          </div>
+          <div class="proj-stack">
+            <span class="ps-chip">Python</span><span class="ps-chip">OpenAI API</span><span class="ps-chip">Streamlit</span>
+          </div>
+          <div class="proj-links">
+            <a href="#" class="pl-btn outline">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Flight Booking -->
+      <div class="proj-card" data-cat="fullstack">
+        <div class="proj-card-visual" style="background:linear-gradient(135deg,#e8eaf6,#c5cae9)"><span>✈️</span></div>
+        <div class="proj-card-body">
+          <div class="proj-name">Online Flight Booking System</div>
+          <div class="proj-line">Full-Stack Web App · PHP · SQL</div>
+          <p class="proj-desc">A responsive web application for flight search, booking, and reservation management. Supports user registration and secure authentication, flight search with filters (date, destination, class), seat selection, booking confirmation, and reservation history. Built with a PHP backend and SQL database for reliable data persistence. Implements input validation, SQL injection prevention, and session management.</p>
+          <div class="proj-metrics">
+            <div class="proj-metric"><div class="pm-num">Secure</div><div class="pm-label">Auth System</div></div>
+            <div class="proj-metric"><div class="pm-num">Full</div><div class="pm-label">CRUD</div></div>
+          </div>
+          <div class="proj-stack">
+            <span class="ps-chip">PHP</span><span class="ps-chip">MySQL</span><span class="ps-chip">HTML/CSS</span><span class="ps-chip">JavaScript</span>
+          </div>
+          <div class="proj-links">
+            <a href="#" class="pl-btn outline">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container"><div class="cta-band-inner reveal">
+    <h2>Have a project <em>in mind?</em></h2>
+    <p>I'm always excited to work on interesting problems and build meaningful software. Let's talk about what we can create together.</p>
+    <div class="cta-btns"><a href="contact.html" class="btn btn-white btn-lg">Start a Conversation</a><a href="about.html" class="btn btn-outline-white btn-lg">About Me →</a></div>
+  </div></div>
+</section>
+
+<footer class="footer"><div class="container">
+  <div class="footer-top">
+    <div class="ft-brand"><div class="nav-logo">DR<span class="dot">.</span></div><p>CS & AI engineer building scalable software and intelligent systems.</p></div>
+    <div class="ft-col"><h4>Pages</h4><ul><li><a href="about.html">About</a></li><li><a href="skills.html">Skills</a></li><li><a href="experience.html">Experience</a></li><li><a href="projects.html">Projects</a></li><li><a href="certifications.html">Certifications</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div class="ft-col"><h4>Contact</h4><ul><li><a href="mailto:dharmu17reddy@gmail.com">dharmu17reddy@gmail.com</a></li><li><a href="#">LinkedIn</a></li><li><a href="#">GitHub</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><p>© 2025 Dharmendra Reddy M S. Built with passion.</p></div>
+</div></footer>
+<script src="main.js"></script>
+</body>
+</html>

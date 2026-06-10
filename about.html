@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>About — Dharmendra Reddy M S</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<nav class="nav" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">DR<span class="dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li><li><a href="about.html" class="active">About</a></li>
+      <li><a href="skills.html">Skills</a></li><li><a href="experience.html">Experience</a></li>
+      <li><a href="projects.html">Projects</a></li><li><a href="certifications.html">Certifications</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="skills.html">Skills</a>
+    <a href="experience.html">Experience</a><a href="projects.html">Projects</a>
+    <a href="certifications.html">Certifications</a><a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="container page-hero-inner">
+    <p class="section-label">Get to know me</p>
+    <h1 class="section-heading" style="font-size:clamp(2.8rem,6vw,4.2rem)">About <em>Me</em></h1>
+    <p class="section-sub">Computer Science & AI graduate. Systems Engineer. Developer. Community builder.</p>
+  </div>
+</div>
+
+<section class="about-page">
+  <div class="container">
+
+    <!-- Main bio grid -->
+    <div class="ap-main-grid">
+      <div class="ap-photo-wrap reveal-left">
+        <img src="photo.jpg" alt="Dharmendra Reddy" class="ap-photo"/>
+        <div class="ap-photo-badge">
+          <div class="apb-dot"></div>
+          <div class="apb-text">
+            <strong>Available for Opportunities</strong>
+            <span>Open to new projects & roles</span>
+          </div>
+        </div>
+        <div class="ap-facts">
+          <div class="ap-fact"><span class="ap-fact-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>Hyderabad, Telangana, India</div>
+          <div class="ap-fact"><span class="ap-fact-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.17 12 19.79 19.79 0 0 1 1.05 3.29 2 2 0 0 1 3.03 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16z"/></svg></span>+91 96112 41651</div>
+          <div class="ap-fact"><span class="ap-fact-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span>dharmu17reddy@gmail.com</div>
+          <div class="ap-fact"><span class="ap-fact-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span>B.E. CS & AI — CGPA 7.66</div>
+          <div class="ap-fact"><span class="ap-fact-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg></span>Systems Engineer @ TCS</div>
+        </div>
+      </div>
+
+      <div class="ap-bio reveal-right">
+        <p class="section-label">My story</p>
+        <h2 class="section-heading" style="font-size:clamp(1.8rem,3.5vw,2.6rem)">Passionate about building things that <em>matter</em></h2>
+        <p class="ap-bio-text">I'm <strong>Dharmendra Reddy M S</strong>, a Computer Science and Artificial Intelligence graduate from Sri Venkateshwara College of Engineering, Bengaluru. My journey in technology has always been driven by a simple belief: the best software is built at the intersection of clean architecture, thoughtful design, and real human need.</p>
+        <p class="ap-bio-text">From my first Java desktop application to deploying YOLOv3 object detection on a Raspberry Pi for visually impaired users, I've always gravitated toward projects that solve real problems. I built CraveCart — a complete food ordering platform with Razorpay payments — not just to learn Django, but because I wanted to build something people would actually use.</p>
+        <p class="ap-bio-text">Today, I work as a <strong>Systems Engineer at Tata Consultancy Services</strong>, where I'm deepening my expertise in enterprise software, cloud architectures, and production-grade systems. Every day is an opportunity to grow — and I take that seriously.</p>
+        <p class="ap-bio-text">Outside of work, I care deeply about community. I organized a 3-day Web Development Workshop that trained over 50 students and coordinated a VTU internship batch of 30. Sharing knowledge isn't just something I do — it's something I believe in.</p>
+        <div class="ap-values">
+          <span class="ap-val">Problem Solver</span>
+          <span class="ap-val">Team Player</span>
+          <span class="ap-val">Continuous Learner</span>
+          <span class="ap-val">Detail Oriented</span>
+          <span class="ap-val">Community Builder</span>
+          <span class="ap-val">Clean Code Advocate</span>
+        </div>
+        <div class="ap-cta-row">
+          <a href="projects.html" class="btn btn-primary">View My Projects</a>
+          <a href="contact.html" class="btn btn-outline">Let's Connect</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Education -->
+    <div class="ap-edu-section reveal">
+      <p class="section-label">Academic background</p>
+      <h2 class="section-heading">Education</h2>
+      <div class="edu-cards stagger">
+        <div class="edu-card">
+          <div class="edu-icon">🎓</div>
+          <div class="edu-degree">B.E. in Computer Science and Artificial Intelligence</div>
+          <div class="edu-school">Sri Venkateshwara College of Engineering, Bengaluru, Karnataka</div>
+          <div class="edu-meta">
+            <span class="edu-pill year">2021 – 2025</span>
+            <span class="edu-pill grade">CGPA: 7.66</span>
+          </div>
+          <p style="font-size:.85rem;color:var(--ink-3);margin-top:14px;line-height:1.65">Studied algorithms, data structures, OOP, machine learning, computer vision, cloud computing, and software engineering. Completed multiple hands-on projects applying AI/ML to real-world problems.</p>
+        </div>
+        <div class="edu-card">
+          <div class="edu-icon">📚</div>
+          <div class="edu-degree">Pre-University — PCMB (Physics, Chemistry, Mathematics, Biology)</div>
+          <div class="edu-school">Reva Independent PU College, Bengaluru, Karnataka</div>
+          <div class="edu-meta">
+            <span class="edu-pill year">2019 – 2021</span>
+            <span class="edu-pill grade">71%</span>
+          </div>
+          <p style="font-size:.85rem;color:var(--ink-3);margin-top:14px;line-height:1.65">Built strong foundations in mathematics and sciences. Developed analytical thinking and problem-solving skills that form the backbone of my engineering approach.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Achievements -->
+    <div class="ap-achievements reveal">
+      <p class="section-label">Impact</p>
+      <h2 class="section-heading">Achievements &amp; Contributions</h2>
+      <div class="ach-row stagger">
+        <div class="ach-big-card">
+          <div class="ach-big-num" data-target="50" data-suffix="+">0+</div>
+          <h3>Students Trained</h3>
+          <p>Organized and led a 3-day Web Development Workshop in collaboration with industry professionals. Covered HTML, CSS, JavaScript, and modern web frameworks — giving 50+ students practical, job-ready skills.</p>
+        </div>
+        <div class="ach-big-card">
+          <div class="ach-big-num" data-target="30">0</div>
+          <h3>Internship Batch Coordinated</h3>
+          <p>Coordinated a VTU internship batch of 30 students, managing schedules, session logistics, and ensuring all students successfully completed their project deliverables on time.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band">
+  <div class="container">
+    <div class="cta-band-inner reveal">
+      <h2>Want to work <em>together?</em></h2>
+      <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of something great.</p>
+      <div class="cta-btns">
+        <a href="contact.html" class="btn btn-white btn-lg">Get in Touch</a>
+        <a href="projects.html" class="btn btn-outline-white btn-lg">See My Work</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="ft-brand"><div class="nav-logo">DR<span class="dot">.</span></div><p>CS & AI engineer building scalable software and intelligent systems.</p></div>
+      <div class="ft-col"><h4>Pages</h4><ul><li><a href="about.html">About</a></li><li><a href="skills.html">Skills</a></li><li><a href="experience.html">Experience</a></li><li><a href="projects.html">Projects</a></li><li><a href="certifications.html">Certifications</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="ft-col"><h4>Contact</h4><ul><li><a href="mailto:dharmu17reddy@gmail.com">dharmu17reddy@gmail.com</a></li><li><a href="#">LinkedIn</a></li><li><a href="#">GitHub</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 Dharmendra Reddy M S. Built with passion.</p></div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
